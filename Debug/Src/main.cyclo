@@ -1,0 +1,12 @@
+../Src/main.c:8:6:system_clock_config	4
+../Src/main.c:32:6:peripheral_clock_enable	1
+../Src/main.c:38:6:timer_init	1
+../Src/main.c:46:6:adc_init	1
+../Src/main.c:62:6:dma_init	2
+../Src/main.c:78:6:itm_init	1
+../Src/main.c:85:6:itm_putchar	2
+../Src/main.c:90:6:itm_puts	2
+../Src/main.c:94:6:itm_send_uint	4
+../Src/main.c:113:5:_write	2
+../Src/main.c:121:6:DMA2_Stream0_IRQHandler	2
+../Src/main.c:128:5:main	5
